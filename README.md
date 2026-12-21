@@ -66,6 +66,23 @@ Btab is the primary reader. It owns the platform, verification, tier badges, sup
 - **Check before relying on it:** there is no single decision log in this repository. Keep Gate 1, Gate 2 and Gate 3 decisions in one place; `archive/` and `research/` are history, not the decision record.
 - **Use the right record:** treat `docs/pilot/` as current, `docs/archive/` as retired, and `docs/research/` as prior versions and plans.
 
+## Why Btab should read this repo
+
+Btab is the primary reader because it owns the platform, verification, tier badges, support, funding and the Gate 2 national-launch decision. For Btab, this is a talent-and-customer pipeline, not a charity target: a recurring supply of pre-founder operators and a large military-spouse population with unmet employment needs. The repository gives Btab the program plan, gates, metrics and money rules in one place.
+
+1. **Btab gets a recurring pre-founder pipeline, not a one-time campaign.** More than 210,000 service members separated in FY2023; Btab can reach trained operators and potential founders as they leave structured service and enter civilian business.
+2. **Military spouses are a large, underserved talent and customer pool.** GAO estimates about 540,000 civilian military spouses: 270,000 employed, 196,000 not in the labor force, and 74,000 actively seeking work; spouse unemployment is 20–21%, versus about 3.7% nationally, with 69% of spouses in the labor force in 2024.
+3. **Veterans bring proven operator skills and a lower unemployment rate.** There were 17.6 million veterans in 2024, with a 3.0% unemployment rate versus 3.9% for nonveterans; Gulf War-era II veteran men are overrepresented in management, professional and related roles (41.9% versus 39.7% for nonveteran men), and veteran women are at 59.3% versus 49.1%. That is a ready-made pool of operators, sellers and platform users.
+4. **The repo removes discovery cost and makes the national test decidable.** It documents the sequential pilot-to-founders flow, the Week 5/16/42 gates, 1,000 Tier 0 by Week 14, 60% Tier 1 conversion within 14 days of verification access, 15% Tier 2 conversion by Week 14, money rules, partner levels and metric definitions.
+5. **Btab can fund, measure and decide without reading the archive.** The pilot docs give Btab one current record for the offer, build, partner model and budget; `archive/` and `research/` are clearly separated for history, so Btab's Week 5, 16 and 42 decisions rest on the current plan.
+
+**Sources for the numbers**
+
+- GAO-25-107205: more than 210,000 service members separated in FY2023.
+- GAO-24-106263: about 540,000 civilian military spouses; 270,000 employed; 196,000 not in the labor force; 74,000 seeking work.
+- BLS, *Employment Situation of Veterans — 2024*: 17.6 million veterans; 3.0% veteran unemployment versus 3.9% for nonveterans; 41.9% and 59.3% management/professional shares.
+- 2024 Survey of Active Duty Spouses and the DOL Military Spouses Fact Sheet: 69% in the labor force; 20–21% spouse unemployment; 3.7% national comparison.
+
 ## Stakeholders
 
 ### Btab
