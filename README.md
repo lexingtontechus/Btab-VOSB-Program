@@ -46,37 +46,39 @@ The Week 12 checkpoint is 750 at Tier 0 and 330 at Tier 1. The pilot and founder
 - Btab is sponsor of record for Level 2 workshop sponsorship and claims any available tax deduction. Level 1 donations are recorded to the partner or to SAVI/central fund, not as Btab sponsorships.
 - No per-founder, per-store, per-sale or referral-fee payments.
 
-## Primary reader: Btab
+## Why Btab should support the VOSB program
 
-Btab is the primary reader. It owns the platform, verification, tier badges, support, funding and the Gate 2 national-launch decision. The repository is written so Btab can answer its own questions without reading the archive.
+**Btab's tagline:** "Empower Entrepreneurs. Create Jobs. Strengthen Families." The VOSB program is that tagline with a funnel, a budget and a gate.
 
-| What Btab needs to know | Start here |
-| --- | --- |
-| What the program is, who runs it, and the tier ladder | `docs/pilot/README.md`; `docs/pilot/btab-one-pager.md` |
-| Timeline, gates and success metrics | `btab-one-pager.md` sections 2–4; `lexington-tech-metric-definitions.md` |
-| Money, partner levels, sponsorship/donation rules and attribution | `nonprofit-module-scope.md` sections 4.1–4.10; `lexington-one-pager.md` budget and attribution sections |
-| Platform, data, privacy and tracker build requirements | `technical-brief.md` |
-| Prior versions, business plans and training plans | `docs/archive/` and `docs/research/` |
+**Btab's business drivers.**
 
-**Assessment for Btab**
+- Btab's network: 300,000+ businesses, with a five-year goal of 1 million.
+- Btab.app: a free AI commerce platform, no monthly fee, with profit share on catalogue sales.
+- Strategic Alliance Initiative: storefront, AI tools, supply chain and fulfillment; no significant upfront investment, with partners sharing in the upside.
+- Reseller model: $0 store setup, no stock to buy, free promotion.
+- Tier 2 is the margin tier: preferred terms (profit share, supplier pricing, order handling), early access to Btab's AI agents, and priority support. The cost to Btab is margin, not cash.
 
-- **Strong:** the current documents give one program design, a sequential pilot-to-founders path, explicit tier gates, Stage 1/Stage 2 funding routes, and Level 1/Level 2 money rules.
-- **Strong:** Btab can see its own role, the Week 5, 16 and 42 decision points, and the difference between pilot feedback and national launch.
-- **Check before relying on it:** `docs/pilot/` references companion files such as `partner-pipeline.csv`, `partner-acknowledgment-terms.md` and `nonprofit-rules-summary.md` that are not in this repository. Create them before Gate 1.
-- **Check before relying on it:** there is no single decision log in this repository. Keep Gate 1, Gate 2 and Gate 3 decisions in one place; `archive/` and `research/` are history, not the decision record.
-- **Use the right record:** treat `docs/pilot/` as current, `docs/archive/` as retired, and `docs/research/` as prior versions and plans.
+**Why the program fits those drivers.**
 
-## Why Btab will want this repo
+1. **It creates a repeatable pipeline of trained merchants.** The pilot starts with 25 Veterans; the founders program targets 1,000 Tier 0 by Week 14, 60% Tier 1 within 14 days of verification access, 15% Tier 2 by Week 14, 400 partner-referred founders, and 10 partners sending founders.
+2. **It monetizes at Tier 2, not at signup.** Tier 2 gives preferred terms and premium access; Btab earns through its normal profit share on catalogue sales, with no separate founder fee. The program budget buys training, operations and support, not per-founder payments.
+3. **It lowers acquisition cost through partners.** Ten information partners, three SBA workshop hosts and one Boots to Business host can reach Veterans and military spouses; 400 founders are expected through partner links. Workshop sponsorship is fixed at $1,500 per workshop, Level 1 includes a donation element, and there are no per-founder, per-store, per-sale or referral-fee payments.
+4. **It is controllable and gated.** The pilot is 25 founders; Gate 1 is Week 5; the 1,000 floor is Week 14; Gate 2 is Week 16; the national trial runs Weeks 17–41; Gate 3 is Week 42. Btab owns the offer, tiers, verification, badges, support, funding and the launch decision, with alerts and a tracker computed from Btab's own records.
+5. **It is cheap at scale.** At the 1,000-founder floor, the recommended budget is about $32 per founder; support and verification are about $6,200 plus helpdesk seats per 1,000 Tier 0; the beta total is $48,771; the post-beta run rate is about $7,700 per month. Live training sessions do not grow with attendance.
 
-Btab owns the platform, verification, tier badges, support, funding and the Gate 2 national-launch decision. Btab doesn't need another pitch deck—it needs a plan that shows the demand, the delivery model and the money. This repo is that plan: a massive transition pipeline turned into a repeatable founder pipeline, with the gates, metrics and money rules in one place.
+**The ask.**
 
-**The pipeline is big. The plan is ready.**
+- Approve Tier 0 start and the 1,000-founder floor by Week 0.
+- Approve the Tier 1/Tier 2 beta and the beta budget by Week 4–5.
+- Name the Btab owners: engineering, verification/support, counsel and marketing; approve Tier 2 terms.
+- Use Gate 1 at Week 5 to decide whether to open to all, and Gate 2 at Week 16 to decide national launch.
 
-1. **A standing pipeline of future founders.** More than 210,000 service members separated in FY2023; Btab can reach trained operators and potential founders as they leave structured service and enter civilian business.
-2. **A massive military-spouse market.** GAO estimates about 540,000 civilian military spouses: 270,000 employed, 196,000 not in the labor force, and 74,000 actively seeking work. Spouse unemployment is 20–21% versus about 3.7% nationally, with 69% of spouses in the labor force in 2024.
-3. **Veterans with proven operator skills.** There were 17.6 million veterans in 2024, with a 3.0% unemployment rate versus 3.9% for nonveterans. Gulf War-era II veteran men are overrepresented in management, professional and related roles (41.9% versus 39.7% for nonveteran men), and veteran women are at 59.3% versus 49.1%. That is a ready-made pool of operators, sellers and platform users.
-4. **A plan that removes the homework.** The repo documents the sequential pilot-to-founders flow, the Week 5/16/42 gates, 1,000 Tier 0 by Week 14, 60% Tier 1 conversion within 14 days of verification access, 15% Tier 2 conversion by Week 14, money rules, partner levels and metric definitions.
-5. **A decision-ready package.** The pilot docs are the current record for the offer, build, partner model and budget; `archive/` and `research/` are clearly separated for history. Btab can fund, measure and decide at Week 5, 16 and 42 without reading the archive.
+**What Btab gets.**
+
+- A measured path from 25 pilot founders to 1,000 Tier 0 to national launch.
+- A Tier 2 margin tier with preferred terms and premium access.
+- A partner channel that reaches the Veteran and military-spouse market without per-founder payments or member-data handoffs.
+- A program that supports Btab's tagline and its 300,000-to-1-million business goal.
 
 **Sources for the numbers**
 
@@ -84,6 +86,7 @@ Btab owns the platform, verification, tier badges, support, funding and the Gate
 - GAO-24-106263: about 540,000 civilian military spouses; 270,000 employed; 196,000 not in the labor force; 74,000 seeking work.
 - BLS, *Employment Situation of Veterans — 2024*: 17.6 million veterans; 3.0% veteran unemployment versus 3.9% for nonveterans; 41.9% and 59.3% management/professional shares.
 - 2024 Survey of Active Duty Spouses and the DOL Military Spouses Fact Sheet: 69% in the labor force; 20–21% spouse unemployment; 3.7% national comparison.
+- Btab program plan and Lexington one-pager: 1,000-founder floor, 60% Tier 1, 15% Tier 2, 400 partner-referred founders, $31,671 training, $23,100 operations, $6,000 workshop sponsorship, $48,771 beta total, about $7,700 monthly run rate, about $32 per founder at 1,000, and about $6,200 plus seats per 1,000 Tier 0 for support and verification.
 
 ## Stakeholders
 
