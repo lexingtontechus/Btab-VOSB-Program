@@ -36,7 +36,7 @@ This repository is the program documentation library. It is not the Btab platfor
 
 The Week 12 checkpoint is 750 at Tier 0 and 330 at Tier 1. The pilot and founders program are sequential, not concurrent: pilot participants continue into the founders program as its first members.
 
-## Money at a glance
+## Budget
 
 - Training is $31,671; operations are $23,100; Level 2 sponsorship is $6,000 taken from operations; the program total is $48,771 at the budget rate.
 - Level 2 is $1,500 per workshop; 4 workshops (3 Module A + 1 Reboot) total $6,000. If actual cost exceeds $1,500, Lexington covers the deficit; that deficit is not a sponsorship and is not claimed as a tax deduction.
@@ -66,15 +66,17 @@ Btab is the primary reader. It owns the platform, verification, tier badges, sup
 - **Check before relying on it:** there is no single decision log in this repository. Keep Gate 1, Gate 2 and Gate 3 decisions in one place; `archive/` and `research/` are history, not the decision record.
 - **Use the right record:** treat `docs/pilot/` as current, `docs/archive/` as retired, and `docs/research/` as prior versions and plans.
 
-## Why Btab should read this repo
+## Why Btab will want this repo
 
-Btab is the primary reader because it owns the platform, verification, tier badges, support, funding and the Gate 2 national-launch decision. For Btab, this is a talent-and-customer pipeline, not a charity target: a recurring supply of pre-founder operators and a large military-spouse population with unmet employment needs. The repository gives Btab the program plan, gates, metrics and money rules in one place.
+Btab owns the platform, verification, tier badges, support, funding and the Gate 2 national-launch decision. Btab doesn't need another pitch deck—it needs a plan that shows the demand, the delivery model and the money. This repo is that plan: a massive transition pipeline turned into a repeatable founder pipeline, with the gates, metrics and money rules in one place.
 
-1. **Btab gets a recurring pre-founder pipeline, not a one-time campaign.** More than 210,000 service members separated in FY2023; Btab can reach trained operators and potential founders as they leave structured service and enter civilian business.
-2. **Military spouses are a large, underserved talent and customer pool.** GAO estimates about 540,000 civilian military spouses: 270,000 employed, 196,000 not in the labor force, and 74,000 actively seeking work; spouse unemployment is 20–21%, versus about 3.7% nationally, with 69% of spouses in the labor force in 2024.
-3. **Veterans bring proven operator skills and a lower unemployment rate.** There were 17.6 million veterans in 2024, with a 3.0% unemployment rate versus 3.9% for nonveterans; Gulf War-era II veteran men are overrepresented in management, professional and related roles (41.9% versus 39.7% for nonveteran men), and veteran women are at 59.3% versus 49.1%. That is a ready-made pool of operators, sellers and platform users.
-4. **The repo removes discovery cost and makes the national test decidable.** It documents the sequential pilot-to-founders flow, the Week 5/16/42 gates, 1,000 Tier 0 by Week 14, 60% Tier 1 conversion within 14 days of verification access, 15% Tier 2 conversion by Week 14, money rules, partner levels and metric definitions.
-5. **Btab can fund, measure and decide without reading the archive.** The pilot docs give Btab one current record for the offer, build, partner model and budget; `archive/` and `research/` are clearly separated for history, so Btab's Week 5, 16 and 42 decisions rest on the current plan.
+**The pipeline is big. The plan is ready.**
+
+1. **A standing pipeline of future founders.** More than 210,000 service members separated in FY2023; Btab can reach trained operators and potential founders as they leave structured service and enter civilian business.
+2. **A massive military-spouse market.** GAO estimates about 540,000 civilian military spouses: 270,000 employed, 196,000 not in the labor force, and 74,000 actively seeking work. Spouse unemployment is 20–21% versus about 3.7% nationally, with 69% of spouses in the labor force in 2024.
+3. **Veterans with proven operator skills.** There were 17.6 million veterans in 2024, with a 3.0% unemployment rate versus 3.9% for nonveterans. Gulf War-era II veteran men are overrepresented in management, professional and related roles (41.9% versus 39.7% for nonveteran men), and veteran women are at 59.3% versus 49.1%. That is a ready-made pool of operators, sellers and platform users.
+4. **A plan that removes the homework.** The repo documents the sequential pilot-to-founders flow, the Week 5/16/42 gates, 1,000 Tier 0 by Week 14, 60% Tier 1 conversion within 14 days of verification access, 15% Tier 2 conversion by Week 14, money rules, partner levels and metric definitions.
+5. **A decision-ready package.** The pilot docs are the current record for the offer, build, partner model and budget; `archive/` and `research/` are clearly separated for history. Btab can fund, measure and decide at Week 5, 16 and 42 without reading the archive.
 
 **Sources for the numbers**
 
