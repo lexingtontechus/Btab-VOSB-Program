@@ -1,0 +1,25 @@
+# Veteran Founder Program — Pilot Project Plan (Skeleton)
+
+| Week | Btab | Lexington Tech | SAVI |
+| --- | --- | --- | --- |
+| 0 | Registration link for 25 pilot participants open; manual verification process ready; tracker build phase 0 | Recruit and onboard 25; invitations sent under Btab's name; assign dedicated reviewers; schedule check-ins | Build SAVI outreach list and community map; draft one email and two posts; prepare board disclosure |
+| 1 | Platform monitoring; support queue set up | Onboarding and store-build coaching; training session 1; check-in 1; log feedback | Review draft with SAVI counsel; plan community session; no external send |
+| 2 | Store build and publish support; first-sale monitoring | Store build and publish coaching; seller basics training; manual verification for ready founders; check-in 2 | Board briefing; decide participation and level; Executive Director recused |
+| 3 | Tier rules, label wording and verification fallback decided; ID.me integration build starts | Pilot milestone check: store build and publish, training; issues log | Finalize email and posts if approved; schedule community session |
+| 4 | First-sale data review; support-load input; ID.me integration build; platform monitoring; support monitoring; tracking review | Pilot first-sale check; feedback synthesis; support-load review; partner outreach begins | If approved: send first email, publish two posts, log replies; otherwise hold |
+| 5 | Gate 1: pilot review and feedback to Btab; approve Tier 1 and Tier 2 gates; confirm ID.me live; self-service verification from My Account; review store labels and acknowledgment terms; tracker phase 1; public Tier 0 opens | Gate 1 pack and feedback; partner statement of work issued; founders program onboarding; 25 pilot members continue as first members | Statement of work countersigned; partner outreach launches; workshop dates scoped; same terms as any partner; board decision if it participates |
+| 6 | Founders program at scale; support agent and live desk live; ID.me live; verification self-service | Founders program at scale; 25 continue; weekly report; training and partner campaigns | Campaigns send; partner-referred signups tracked |
+| 7 | Queue and support monitoring; platform at scale | Founder support; training; partner referrals; check-ins | Finalize SAVI kit and acknowledgment terms; schedule briefing |
+| 8 | Tracker phase 2: all views, alerts, weekly report; support-capacity review | Prepare Week 9 checkpoint: conversion and queue data; training; partner outreach | Hold SAVI briefing; choose level(s); name contact |
+| 9 | Founders checkpoint: conversion and queue review; support-load review; adjustments (not a launch date) | Week 9 checkpoint: conversion, queue health, support load; adjustments; report to Btab | Counsel review; activate registration link and kit; schedule Reboot session |
+| 10 | Scale support toward the 750 Tier 0 trajectory; platform | Outreach toward 750 at Tier 0 by Week 12; training; partner referrals | Information partner: share guides; send first approved email or post (donation) |
+| 11 | Support pace and queue management | Outreach; training; partner campaigns; Tier 1 trajectory toward 330 | Workshop host: Module A workshop; publish community posts (sponsorship) |
+| 12 | Checkpoint: 750 at Tier 0 and 330 at Tier 1; alert review | Week 12 checkpoint; corrective outreach if behind; report to Btab | Boots to Business host: Reboot session; first counts-only report; review attendance (sponsorship) |
+| 13 | Monitor Tier 0 against the 1,000 target; platform and support; tracking review | Outreach toward 1,000 at Tier 0; training; partner referrals | Collect SBA completions; follow up with members |
+| 14 | Floor: 1,000 founders at Tier 0 (platform count) | Floor readout; final pilot and founders summary; Gate 2 preparation | Report partner-referred founders; final partner counts |
+| 15 | Gate 2 preparation: launch readiness, support capacity, funding | Gate 2 preparation: launch materials, partner plan, national training | National partner campaign plan |
+| 16 | Gate 2: national launch (Btab leadership decision) | National launch execution; support at national scale; partner plan | National partner campaign |
+| 17–41 | National trial: platform and support at scale; tracker; intake paced to support capacity; ID.me live; SBA certification processing is a dependency | National trial: founder support, training, partner campaigns; weekly report | Partner campaigns and workshops; same terms if participating |
+| 42 | Gate 3: six-month review and full-production decision; SBA certification and course data input | Gate 3 review pack: data, lessons, costed path to full production | Partner review input; same terms if participating |
+
+**SAVI levels.** SAVI fills all three partner levels at different points: information partner (one email/post; donation), SBA workshop host (one Module A workshop; $1,500 sponsorship), and Boots to Business host (Reboot session; sponsorship). The level active in each week sets whether that work is donation- or sponsorship-funded.

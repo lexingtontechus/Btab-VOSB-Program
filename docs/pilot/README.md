@@ -9,6 +9,7 @@ This folder is the current main documentation for the Veteran Founder Program. S
 | `btab-one-pager.md` | Btab | Program summary, timeline, offer, support, tracking, critical path, Gate 1, Gate 2 and Gate 3 |
 | `lexington-one-pager.md` | Lexington Tech | Tier 2 delivery, budget, sponsorship levels, donation routes, attribution, partner pipeline and critical path |
 | `nonprofit-module-scope.md` | Lexington Tech / Btab | Partner module scope, sections 4.1–4.10, money rules, sponsorship and donation levels, metrics and tasks |
+| `pilot-project-plan.md` | Program lead | Skeleton plan grid: stakeholders as columns, weeks as rows, tasks and critical milestones |
 | `technical-brief.md` | Btab / Lexington Tech | Integrations, data and privacy, tracker requirements, build phases and acceptance tests |
 | `lexington-tech-metric-definitions.md` | Lexington Tech | Lexington measure definitions, formulas, data sources, exclusions and the seeded test |
 
